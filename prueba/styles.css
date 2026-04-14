@@ -1,0 +1,190 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.contenido-principal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+header {
+    background: linear-gradient(90deg, rgb(192, 112, 21), rgb(150, 85, 15));
+    color: white;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+main {
+    flex: 3;
+    padding: 10px;
+}
+
+#curiosidades {
+    flex: 1;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    height: fit-content;
+}
+
+#curiosidades p {
+    margin-bottom: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+#curiosidades:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: #ffffff;
+    padding: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    
+    text-decoration: none;
+    background-color: rgb(192, 112, 21);
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    background-color: rgb(150, 85, 15);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+a:active {
+    transform: scale(0.95);
+}
+
+#nuestros_servicios {
+    display: block;
+}
+
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+#nuestros_servicios article {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#nuestros_servicios article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+#nuestros_servicios img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+#nuestros_servicios article h3 {
+    margin: 10px;
+    color: #c07015;
+}
+
+#nuestros_servicios article h4,
+#nuestros_servicios article p {
+    margin: 10px;
+    font-size: 14px;
+}
+
+#suscripcion article {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 500px;
+    margin: 20px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#suscripcion h3 {
+    text-align: center;
+    color: #c07015;
+    margin-bottom: 15px;
+}
+
+#suscripcion input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+#suscripcion input[type="radio"],
+#suscripcion input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+#suscripcion button {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(192, 112, 21);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#suscripcion button:hover {
+    background-color: rgb(150, 85, 15);
+}
+
+#suscripcion label {
+    font-weight: bold;
+    font-size: 14px;
+}
